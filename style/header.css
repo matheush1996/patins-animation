@@ -5,6 +5,7 @@ header{
   max-width: 80rem; /*largura máxima do container*/
   width: 100%; /*tudo o que estiver dentro do container ocupa toda a largura*/
   padding: 1.25rem 2rem;
+  margin-inline: auto;
 
   img{
     width: 2rem;
